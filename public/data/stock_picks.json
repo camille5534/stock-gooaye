@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-08",
   "recent_episodes": [
     676,
     677,
@@ -790,13 +790,17 @@
         {
           "date": "2026-12-07",
           "close": 678.12
+        },
+        {
+          "date": "2026-12-08",
+          "close": 667.93
         }
       ],
       "last_mention_date": "2026-07-18",
       "base_ep_price": 542.21,
       "base_ep": 658,
-      "current_price": 678.12,
-      "current_pct": 25.07
+      "current_price": 667.93,
+      "current_pct": 23.19
     },
     {
       "code": "2330",
@@ -1724,13 +1728,17 @@
         {
           "date": "2026-12-04",
           "close": 2260.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 2140.0
         }
       ],
       "last_mention_date": "2026-07-18",
       "base_ep_price": 1950.0,
       "base_ep": 651,
-      "current_price": 2260.0,
-      "current_pct": 15.9
+      "current_price": 2140.0,
+      "current_pct": 9.74
     },
     {
       "code": "TSLA",
@@ -2522,13 +2530,17 @@
         {
           "date": "2026-12-07",
           "close": 368.12
+        },
+        {
+          "date": "2026-12-08",
+          "close": 361.59
         }
       ],
       "last_mention_date": "2026-07-18",
       "base_ep_price": 348.95,
       "base_ep": 652,
-      "current_price": 368.12,
-      "current_pct": 5.49
+      "current_price": 361.59,
+      "current_pct": 3.62
     },
     {
       "code": "AAPL",
@@ -3284,13 +3296,17 @@
         {
           "date": "2026-12-07",
           "close": 349.46
+        },
+        {
+          "date": "2026-12-08",
+          "close": 352.56
         }
       ],
       "last_mention_date": "2026-07-18",
       "base_ep_price": 246.63,
       "base_ep": 648,
-      "current_price": 349.46,
-      "current_pct": 41.69
+      "current_price": 352.56,
+      "current_pct": 42.95
     },
     {
       "code": "INTC",
@@ -4054,13 +4070,17 @@
         {
           "date": "2026-12-07",
           "close": 55.64
+        },
+        {
+          "date": "2026-12-08",
+          "close": 55.1
         }
       ],
       "last_mention_date": "2026-07-18",
       "base_ep_price": 50.38,
       "base_ep": 650,
-      "current_price": 55.64,
-      "current_pct": 10.44
+      "current_price": 55.1,
+      "current_pct": 9.37
     },
     {
       "code": "2454",
@@ -4904,13 +4924,17 @@
         {
           "date": "2026-12-04",
           "close": 3850.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 3725.0
         }
       ],
       "last_mention_date": "2026-07-18",
       "base_ep_price": 1790.0,
       "base_ep": 653,
-      "current_price": 3850.0,
-      "current_pct": 115.08
+      "current_price": 3725.0,
+      "current_pct": 108.1
     },
     {
       "code": "0050",
@@ -6032,13 +6056,17 @@
         {
           "date": "2026-12-07",
           "close": 339.26
+        },
+        {
+          "date": "2026-12-08",
+          "close": 338.15
         }
       ],
       "last_mention_date": "2026-07-18",
       "base_ep_price": 395.65,
       "base_ep": 678,
-      "current_price": 339.26,
-      "current_pct": -14.25
+      "current_price": 338.15,
+      "current_pct": -14.53
     },
     {
       "code": "2492",
@@ -6666,13 +6694,17 @@
         {
           "date": "2026-12-04",
           "close": 261.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 235.0
         }
       ],
       "last_mention_date": "2026-07-15",
       "base_ep_price": 147.0,
       "base_ep": 659,
-      "current_price": 261.0,
-      "current_pct": 77.55
+      "current_price": 235.0,
+      "current_pct": 59.86
     },
     {
       "code": "2449",
@@ -7116,13 +7148,17 @@
         {
           "date": "2026-12-04",
           "close": 201.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 181.0
         }
       ],
       "last_mention_date": "2026-07-15",
       "base_ep_price": 334.29,
       "base_ep": 676,
-      "current_price": 201.0,
-      "current_pct": -39.87
+      "current_price": 181.0,
+      "current_pct": -45.86
     },
     {
       "code": "3374",
@@ -7534,13 +7570,17 @@
         {
           "date": "2026-12-04",
           "close": 362.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 326.0
         }
       ],
       "last_mention_date": "2026-07-15",
       "base_ep_price": 402.0,
       "base_ep": 679,
-      "current_price": 362.0,
-      "current_pct": -9.95
+      "current_price": 326.0,
+      "current_pct": -18.91
     },
     {
       "code": "6770",
@@ -7952,13 +7992,17 @@
         {
           "date": "2026-12-04",
           "close": 52.9
+        },
+        {
+          "date": "2026-12-07",
+          "close": 49.55
         }
       ],
       "last_mention_date": "2026-07-15",
       "base_ep_price": 76.1,
       "base_ep": 679,
-      "current_price": 52.9,
-      "current_pct": -30.49
+      "current_price": 49.55,
+      "current_pct": -34.89
     },
     {
       "code": "NVDA",
@@ -8794,13 +8838,17 @@
         {
           "date": "2026-12-07",
           "close": 130.87
+        },
+        {
+          "date": "2026-12-08",
+          "close": 130.79
         }
       ],
       "last_mention_date": "2026-07-11",
       "base_ep_price": 175.75,
       "base_ep": 649,
-      "current_price": 130.87,
-      "current_pct": -25.54
+      "current_price": 130.79,
+      "current_pct": -25.58
     },
     {
       "code": "META",
@@ -9260,13 +9308,17 @@
         {
           "date": "2026-12-07",
           "close": 650.6
+        },
+        {
+          "date": "2026-12-08",
+          "close": 660.27
         }
       ],
       "last_mention_date": "2026-07-11",
       "base_ep_price": 600.29,
       "base_ep": 676,
-      "current_price": 650.6,
-      "current_pct": 8.38
+      "current_price": 660.27,
+      "current_pct": 9.99
     },
     {
       "code": "CDNS",
@@ -9698,13 +9750,17 @@
         {
           "date": "2026-12-07",
           "close": 290.14
+        },
+        {
+          "date": "2026-12-08",
+          "close": 303.62
         }
       ],
       "last_mention_date": "2026-07-11",
       "base_ep_price": 377.92,
       "base_ep": 678,
-      "current_price": 290.14,
-      "current_pct": -23.23
+      "current_price": 303.62,
+      "current_pct": -19.66
     },
     {
       "code": "SLAB",
@@ -10136,13 +10192,17 @@
         {
           "date": "2026-12-07",
           "close": 222.25
+        },
+        {
+          "date": "2026-12-08",
+          "close": 222.41
         }
       ],
       "last_mention_date": "2026-07-11",
       "base_ep_price": 218.75,
       "base_ep": 678,
-      "current_price": 222.25,
-      "current_pct": 1.6
+      "current_price": 222.41,
+      "current_pct": 1.67
     },
     {
       "code": "NET",
@@ -10894,13 +10954,17 @@
         {
           "date": "2026-12-07",
           "close": 362.3
+        },
+        {
+          "date": "2026-12-08",
+          "close": 376.77
         }
       ],
       "last_mention_date": "2026-07-08",
       "base_ep_price": 218.0,
       "base_ep": 647,
-      "current_price": 362.3,
-      "current_pct": 66.19
+      "current_price": 376.77,
+      "current_pct": 72.83
     },
     {
       "code": "2327",
@@ -11664,13 +11728,17 @@
         {
           "date": "2026-12-04",
           "close": 384.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 360.5
         }
       ],
       "last_mention_date": "2026-07-08",
       "base_ep_price": 303.5,
       "base_ep": 652,
-      "current_price": 384.0,
-      "current_pct": 26.52
+      "current_price": 360.5,
+      "current_pct": 18.78
     },
     {
       "code": "CRWD",
@@ -12266,13 +12334,17 @@
         {
           "date": "2026-12-07",
           "close": 245.47
+        },
+        {
+          "date": "2026-12-08",
+          "close": 254.33
         }
       ],
       "last_mention_date": "2026-07-08",
       "base_ep_price": 154.71,
       "base_ep": 662,
-      "current_price": 245.47,
-      "current_pct": 58.66
+      "current_price": 254.33,
+      "current_pct": 64.39
     },
     {
       "code": "GOOGL",
@@ -12856,13 +12928,17 @@
         {
           "date": "2026-12-07",
           "close": 287.75
+        },
+        {
+          "date": "2026-12-08",
+          "close": 286.35
         }
       ],
       "last_mention_date": "2026-07-08",
       "base_ep_price": 388.88,
       "base_ep": 664,
-      "current_price": 287.75,
-      "current_pct": -26.01
+      "current_price": 286.35,
+      "current_pct": -26.37
     },
     {
       "code": "3711",
@@ -13298,13 +13374,17 @@
         {
           "date": "2026-12-04",
           "close": 579.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 542.0
         }
       ],
       "last_mention_date": "2026-07-04",
       "base_ep_price": 679.0,
       "base_ep": 676,
-      "current_price": 579.0,
-      "current_pct": -14.73
+      "current_price": 542.0,
+      "current_pct": -20.18
     },
     {
       "code": "6271",
@@ -13740,13 +13820,17 @@
         {
           "date": "2026-12-04",
           "close": 218.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 198.0
         }
       ],
       "last_mention_date": "2026-07-04",
       "base_ep_price": 272.0,
       "base_ep": 676,
-      "current_price": 218.0,
-      "current_pct": -19.85
+      "current_price": 198.0,
+      "current_pct": -27.21
     },
     {
       "code": "3264",
@@ -14182,13 +14266,17 @@
         {
           "date": "2026-12-04",
           "close": 174.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 157.0
         }
       ],
       "last_mention_date": "2026-07-04",
       "base_ep_price": 257.0,
       "base_ep": 676,
-      "current_price": 174.0,
-      "current_pct": -32.3
+      "current_price": 157.0,
+      "current_pct": -38.91
     }
   ],
   "history": [
@@ -14802,13 +14890,17 @@
         {
           "date": "2026-12-04",
           "close": 6730.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 6460.0
         }
       ],
       "last_mention_date": "2026-07-01",
       "base_ep_price": 4955.0,
       "base_ep": 659,
-      "current_price": 6730.0,
-      "current_pct": 35.82
+      "current_price": 6460.0,
+      "current_pct": 30.37
     },
     {
       "code": "3661",
@@ -15428,13 +15520,17 @@
         {
           "date": "2026-12-04",
           "close": 4220.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 4085.0
         }
       ],
       "last_mention_date": "2026-07-01",
       "base_ep_price": 4565.0,
       "base_ep": 659,
-      "current_price": 4220.0,
-      "current_pct": -7.56
+      "current_price": 4085.0,
+      "current_pct": -10.51
     },
     {
       "code": "ON",
@@ -15986,13 +16082,17 @@
         {
           "date": "2026-12-07",
           "close": 63.94
+        },
+        {
+          "date": "2026-12-08",
+          "close": 62.01
         }
       ],
       "last_mention_date": "2026-07-01",
       "base_ep_price": 121.62,
       "base_ep": 672,
-      "current_price": 63.94,
-      "current_pct": -47.43
+      "current_price": 62.01,
+      "current_pct": -49.01
     },
     {
       "code": "8046",
@@ -16440,13 +16540,17 @@
         {
           "date": "2026-12-04",
           "close": 750.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 675.0
         }
       ],
       "last_mention_date": "2026-07-01",
       "base_ep_price": 1175.0,
       "base_ep": 675,
-      "current_price": 750.0,
-      "current_pct": -36.17
+      "current_price": 675.0,
+      "current_pct": -42.55
     },
     {
       "code": "PLTR",
@@ -17206,13 +17310,17 @@
         {
           "date": "2026-12-07",
           "close": 177.56
+        },
+        {
+          "date": "2026-12-08",
+          "close": 184.4
         }
       ],
       "last_mention_date": "2026-06-27",
       "base_ep_price": 154.96,
       "base_ep": 647,
-      "current_price": 177.56,
-      "current_pct": 14.58
+      "current_price": 184.4,
+      "current_pct": 19.0
     },
     {
       "code": "MRVL",
@@ -18016,13 +18124,17 @@
         {
           "date": "2026-12-07",
           "close": 146.71
+        },
+        {
+          "date": "2026-12-08",
+          "close": 147.01
         }
       ],
       "last_mention_date": "2026-06-27",
       "base_ep_price": 87.81,
       "base_ep": 648,
-      "current_price": 146.71,
-      "current_pct": 67.08
+      "current_price": 147.01,
+      "current_pct": 67.42
     },
     {
       "code": "7922",
@@ -18441,6 +18553,10 @@
         },
         {
           "date": "2026-12-03",
+          "close": 100.5
+        },
+        {
+          "date": "2026-12-08",
           "close": 100.5
         }
       ],
@@ -19212,13 +19328,17 @@
         {
           "date": "2026-12-07",
           "close": 310.22
+        },
+        {
+          "date": "2026-12-08",
+          "close": 308.19
         }
       ],
       "last_mention_date": "2026-06-24",
       "base_ep_price": 422.65,
       "base_ep": 655,
-      "current_price": 310.22,
-      "current_pct": -26.6
+      "current_price": 308.19,
+      "current_pct": -27.08
     },
     {
       "code": "COHR",
@@ -19697,14 +19817,18 @@
         },
         {
           "date": "2026-12-07",
-          "close": 238.89
+          "close": 238.95
+        },
+        {
+          "date": "2026-12-08",
+          "close": 231.07
         }
       ],
       "last_mention_date": "2026-06-24",
       "base_ep_price": 392.5,
       "base_ep": 673,
-      "current_price": 238.89,
-      "current_pct": -39.14
+      "current_price": 231.07,
+      "current_pct": -41.13
     },
     {
       "code": "TXN",
@@ -20208,13 +20332,17 @@
         {
           "date": "2026-12-07",
           "close": 274.31
+        },
+        {
+          "date": "2026-12-08",
+          "close": 276.17
         }
       ],
       "last_mention_date": "2026-06-20",
       "base_ep_price": 301.88,
       "base_ep": 671,
-      "current_price": 274.31,
-      "current_pct": -9.13
+      "current_price": 276.17,
+      "current_pct": -8.52
     },
     {
       "code": "STM",
@@ -20701,14 +20829,18 @@
         },
         {
           "date": "2026-12-07",
-          "close": 40.8
+          "close": 40.83
+        },
+        {
+          "date": "2026-12-08",
+          "close": 40.62
         }
       ],
       "last_mention_date": "2026-06-20",
       "base_ep_price": 79.91,
       "base_ep": 672,
-      "current_price": 40.8,
-      "current_pct": -48.94
+      "current_price": 40.62,
+      "current_pct": -49.17
     },
     {
       "code": "2317",
@@ -21248,13 +21380,17 @@
         {
           "date": "2026-12-04",
           "close": 223.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 214.0
         }
       ],
       "last_mention_date": "2026-06-17",
       "base_ep_price": 293.5,
       "base_ep": 666,
-      "current_price": 223.0,
-      "current_pct": -24.02
+      "current_price": 214.0,
+      "current_pct": -27.09
     },
     {
       "code": "6208",
@@ -21738,13 +21874,17 @@
         {
           "date": "2026-12-04",
           "close": 66.5
+        },
+        {
+          "date": "2026-12-07",
+          "close": 64.6
         }
       ],
       "last_mention_date": "2026-06-17",
       "base_ep_price": 91.8,
       "base_ep": 671,
-      "current_price": 66.5,
-      "current_pct": -27.56
+      "current_price": 64.6,
+      "current_pct": -29.63
     },
     {
       "code": "ADBE",
@@ -22372,13 +22512,17 @@
         {
           "date": "2026-12-07",
           "close": 214.91
+        },
+        {
+          "date": "2026-12-08",
+          "close": 220.29
         }
       ],
       "last_mention_date": "2026-06-06",
       "base_ep_price": 253.96,
       "base_ep": 658,
-      "current_price": 214.91,
-      "current_pct": -15.38
+      "current_price": 220.29,
+      "current_pct": -13.26
     },
     {
       "code": "QCOM",
@@ -22978,13 +23122,17 @@
         {
           "date": "2026-12-07",
           "close": 155.93
+        },
+        {
+          "date": "2026-12-08",
+          "close": 156.68
         }
       ],
       "last_mention_date": "2026-06-06",
       "base_ep_price": 213.17,
       "base_ep": 661,
-      "current_price": 155.93,
-      "current_pct": -26.85
+      "current_price": 156.68,
+      "current_pct": -26.5
     },
     {
       "code": "2357",
@@ -23496,13 +23644,17 @@
         {
           "date": "2026-12-04",
           "close": 798.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 750.0
         }
       ],
       "last_mention_date": "2026-06-06",
       "base_ep_price": 844.0,
       "base_ep": 668,
-      "current_price": 798.0,
-      "current_pct": -5.45
+      "current_price": 750.0,
+      "current_pct": -11.14
     },
     {
       "code": "2382",
@@ -24034,13 +24186,17 @@
         {
           "date": "2026-12-04",
           "close": 270.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 262.0
         }
       ],
       "last_mention_date": "2026-05-30",
       "base_ep_price": 372.5,
       "base_ep": 666,
-      "current_price": 270.0,
-      "current_pct": -27.52
+      "current_price": 262.0,
+      "current_pct": -29.66
     },
     {
       "code": "6669",
@@ -24572,13 +24728,17 @@
         {
           "date": "2026-12-04",
           "close": 1550.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 1440.0
         }
       ],
       "last_mention_date": "2026-05-30",
       "base_ep_price": 1848.94,
       "base_ep": 666,
-      "current_price": 1550.0,
-      "current_pct": -16.17
+      "current_price": 1440.0,
+      "current_pct": -22.12
     },
     {
       "code": "VSH",
@@ -25245,14 +25405,18 @@
         },
         {
           "date": "2026-12-07",
-          "close": 23.37
+          "close": 23.39
+        },
+        {
+          "date": "2026-12-08",
+          "close": 23.45
         }
       ],
       "last_mention_date": "2026-05-27",
       "base_ep_price": 26.94,
       "base_ep": 655,
-      "current_price": 23.37,
-      "current_pct": -13.25
+      "current_price": 23.45,
+      "current_pct": -12.95
     },
     {
       "code": "2404",
@@ -25916,13 +26080,17 @@
         {
           "date": "2026-12-04",
           "close": 975.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 945.0
         }
       ],
       "last_mention_date": "2026-05-23",
       "base_ep_price": 1155.0,
       "base_ep": 664,
-      "current_price": 975.0,
-      "current_pct": -15.58
+      "current_price": 945.0,
+      "current_pct": -18.18
     },
     {
       "code": "PCRFY",
@@ -26494,13 +26662,17 @@
         {
           "date": "2026-12-04",
           "close": 3169.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 3053.0
         }
       ],
       "last_mention_date": "2026-05-20",
       "base_ep_price": 3348.0,
       "base_ep": 662,
-      "current_price": 3169.0,
-      "current_pct": -5.35
+      "current_price": 3053.0,
+      "current_pct": -8.81
     },
     {
       "code": "ROHM",
@@ -27064,13 +27236,17 @@
         {
           "date": "2026-12-04",
           "close": 3010.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 2921.5
         }
       ],
       "last_mention_date": "2026-05-16",
       "base_ep_price": 4145.0,
       "base_ep": 662,
-      "current_price": 3010.0,
-      "current_pct": -27.38
+      "current_price": 2921.5,
+      "current_pct": -29.52
     },
     {
       "code": "4919",
@@ -27718,6 +27894,10 @@
         {
           "date": "2026-12-04",
           "close": 107.5
+        },
+        {
+          "date": "2026-12-07",
+          "close": 107.5
         }
       ],
       "last_mention_date": "2026-05-13",
@@ -28308,13 +28488,17 @@
         {
           "date": "2026-12-04",
           "close": 181.5
+        },
+        {
+          "date": "2026-12-07",
+          "close": 163.5
         }
       ],
       "last_mention_date": "2026-05-13",
       "base_ep_price": 169.15,
       "base_ep": 661,
-      "current_price": 181.5,
-      "current_pct": 7.3
+      "current_price": 163.5,
+      "current_pct": -3.34
     },
     {
       "code": "2472",
@@ -28898,13 +29082,17 @@
         {
           "date": "2026-12-04",
           "close": 153.5
+        },
+        {
+          "date": "2026-12-07",
+          "close": 140.0
         }
       ],
       "last_mention_date": "2026-05-13",
       "base_ep_price": 233.5,
       "base_ep": 661,
-      "current_price": 153.5,
-      "current_pct": -34.26
+      "current_price": 140.0,
+      "current_pct": -40.04
     },
     {
       "code": "8201",
@@ -29488,13 +29676,17 @@
         {
           "date": "2026-12-04",
           "close": 12.35
+        },
+        {
+          "date": "2026-12-07",
+          "close": 12.15
         }
       ],
       "last_mention_date": "2026-05-13",
       "base_ep_price": 12.8,
       "base_ep": 661,
-      "current_price": 12.35,
-      "current_pct": -3.52
+      "current_price": 12.15,
+      "current_pct": -5.08
     },
     {
       "code": "6449",
@@ -30078,13 +30270,17 @@
         {
           "date": "2026-12-04",
           "close": 140.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 126.0
         }
       ],
       "last_mention_date": "2026-05-13",
       "base_ep_price": 218.0,
       "base_ep": 661,
-      "current_price": 140.0,
-      "current_pct": -35.78
+      "current_price": 126.0,
+      "current_pct": -42.2
     },
     {
       "code": "5536",
@@ -30668,13 +30864,17 @@
         {
           "date": "2026-12-04",
           "close": 694.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 651.0
         }
       ],
       "last_mention_date": "2026-05-13",
       "base_ep_price": 950.0,
       "base_ep": 661,
-      "current_price": 694.0,
-      "current_pct": -26.95
+      "current_price": 651.0,
+      "current_pct": -31.47
     },
     {
       "code": "3548",
@@ -31258,13 +31458,17 @@
         {
           "date": "2026-12-04",
           "close": 50.5
+        },
+        {
+          "date": "2026-12-07",
+          "close": 47.8
         }
       ],
       "last_mention_date": "2026-05-13",
       "base_ep_price": 98.7,
       "base_ep": 661,
-      "current_price": 50.5,
-      "current_pct": -48.83
+      "current_price": 47.8,
+      "current_pct": -51.57
     },
     {
       "code": "2303",
@@ -31912,13 +32116,17 @@
         {
           "date": "2026-12-04",
           "close": 91.5
+        },
+        {
+          "date": "2026-12-07",
+          "close": 87.1
         }
       ],
       "last_mention_date": "2026-05-09",
       "base_ep_price": 78.6,
       "base_ep": 655,
-      "current_price": 91.5,
-      "current_pct": 16.41
+      "current_price": 87.1,
+      "current_pct": 10.81
     },
     {
       "code": "6488",
@@ -32530,13 +32738,17 @@
         {
           "date": "2026-12-04",
           "close": 578.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 533.0
         }
       ],
       "last_mention_date": "2026-05-09",
       "base_ep_price": 721.0,
       "base_ep": 659,
-      "current_price": 578.0,
-      "current_pct": -19.83
+      "current_price": 533.0,
+      "current_pct": -26.07
     },
     {
       "code": "5347",
@@ -33148,13 +33360,17 @@
         {
           "date": "2026-12-04",
           "close": 123.5
+        },
+        {
+          "date": "2026-12-07",
+          "close": 116.0
         }
       ],
       "last_mention_date": "2026-05-09",
       "base_ep_price": 169.0,
       "base_ep": 659,
-      "current_price": 123.5,
-      "current_pct": -26.92
+      "current_price": 116.0,
+      "current_pct": -31.36
     },
     {
       "code": "SNDK",
@@ -33754,13 +33970,17 @@
         {
           "date": "2026-12-07",
           "close": 90.83
+        },
+        {
+          "date": "2026-12-08",
+          "close": 89.84
         }
       ],
       "last_mention_date": "2026-05-09",
       "base_ep_price": 193.45,
       "base_ep": 660,
-      "current_price": 90.83,
-      "current_pct": -53.05
+      "current_price": 89.84,
+      "current_pct": -53.56
     },
     {
       "code": "AMD",
@@ -34484,13 +34704,17 @@
         {
           "date": "2026-12-07",
           "close": 428.69
+        },
+        {
+          "date": "2026-12-08",
+          "close": 419.79
         }
       ],
       "last_mention_date": "2026-05-06",
       "base_ep_price": 220.18,
       "base_ep": 650,
-      "current_price": 428.69,
-      "current_pct": 94.7
+      "current_price": 419.79,
+      "current_pct": 90.66
     },
     {
       "code": "CRM",
@@ -35109,14 +35333,18 @@
         },
         {
           "date": "2026-12-07",
-          "close": 180.11
+          "close": 180.21
+        },
+        {
+          "date": "2026-12-08",
+          "close": 183.04
         }
       ],
       "last_mention_date": "2026-05-02",
       "base_ep_price": 185.48,
       "base_ep": 658,
-      "current_price": 180.11,
-      "current_pct": -2.9
+      "current_price": 183.04,
+      "current_pct": -1.32
     },
     {
       "code": "GOOG",
@@ -35736,13 +35964,17 @@
         {
           "date": "2026-12-07",
           "close": 283.98
+        },
+        {
+          "date": "2026-12-08",
+          "close": 282.41
         }
       ],
       "last_mention_date": "2026-05-02",
       "base_ep_price": 379.64,
       "base_ep": 658,
-      "current_price": 283.98,
-      "current_pct": -25.2
+      "current_price": 282.41,
+      "current_pct": -25.61
     },
     {
       "code": "2337",
@@ -36462,13 +36694,17 @@
         {
           "date": "2026-12-04",
           "close": 71.8
+        },
+        {
+          "date": "2026-12-07",
+          "close": 66.9
         }
       ],
       "last_mention_date": "2026-04-29",
       "base_ep_price": 167.0,
       "base_ep": 657,
-      "current_price": 71.8,
-      "current_pct": -57.01
+      "current_price": 66.9,
+      "current_pct": -59.94
     },
     {
       "code": "6187",
@@ -37116,13 +37352,17 @@
         {
           "date": "2026-12-04",
           "close": 810.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 732.0
         }
       ],
       "last_mention_date": "2026-04-18",
       "base_ep_price": 1225.0,
       "base_ep": 654,
-      "current_price": 810.0,
-      "current_pct": -33.88
+      "current_price": 732.0,
+      "current_pct": -40.24
     },
     {
       "code": "005930",
@@ -37838,13 +38078,17 @@
         {
           "date": "2026-12-04",
           "close": 188800.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 185500.0
         }
       ],
       "last_mention_date": "2026-04-08",
       "base_ep_price": 210500.0,
       "base_ep": 651,
-      "current_price": 188800.0,
-      "current_pct": -10.31
+      "current_price": 185500.0,
+      "current_pct": -11.88
     },
     {
       "code": "006208",
@@ -38524,13 +38768,17 @@
         {
           "date": "2026-12-04",
           "close": 217.3
+        },
+        {
+          "date": "2026-12-07",
+          "close": 206.3
         }
       ],
       "last_mention_date": "2026-04-08",
       "base_ep_price": 183.6,
       "base_ep": 651,
-      "current_price": 217.3,
-      "current_pct": 18.36
+      "current_price": 206.3,
+      "current_pct": 12.36
     },
     {
       "code": "ARM",
@@ -39230,13 +39478,17 @@
         {
           "date": "2026-12-07",
           "close": 153.85
+        },
+        {
+          "date": "2026-12-08",
+          "close": 153.15
         }
       ],
       "last_mention_date": "2026-04-04",
       "base_ep_price": 148.77,
       "base_ep": 650,
-      "current_price": 153.85,
-      "current_pct": 3.41
+      "current_price": 153.15,
+      "current_pct": 2.94
     },
     {
       "code": "3533",
@@ -39920,13 +40172,17 @@
         {
           "date": "2026-12-04",
           "close": 1640.0
+        },
+        {
+          "date": "2026-12-07",
+          "close": 1535.0
         }
       ],
       "last_mention_date": "2026-04-04",
       "base_ep_price": 2030.0,
       "base_ep": 650,
-      "current_price": 1640.0,
-      "current_pct": -19.21
+      "current_price": 1535.0,
+      "current_pct": -24.38
     }
   ]
 }
