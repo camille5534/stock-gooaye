@@ -5590,13 +5590,17 @@
         {
           "date": "2026-12-10",
           "close": 91.1
+        },
+        {
+          "date": "2026-12-11",
+          "close": 86.15
         }
       ],
       "last_mention_date": "2026-07-18",
       "base_ep_price": 102.55,
       "base_ep": 665,
-      "current_price": 91.1,
-      "current_pct": -11.17
+      "current_price": 86.15,
+      "current_pct": -15.99
     },
     {
       "code": "ADI",
@@ -39656,13 +39660,17 @@
         {
           "date": "2026-12-10",
           "close": 205.65
+        },
+        {
+          "date": "2026-12-11",
+          "close": 193.7
         }
       ],
       "last_mention_date": "2026-04-08",
       "base_ep_price": 183.6,
       "base_ep": 651,
-      "current_price": 205.65,
-      "current_pct": 12.01
+      "current_price": 193.7,
+      "current_pct": 5.5
     },
     {
       "code": "ARM",
