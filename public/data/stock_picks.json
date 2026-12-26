@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25",
+  "generated_at": "2026-12-26",
   "recent_episodes": [
     676,
     677,
@@ -28846,13 +28846,17 @@
         {
           "date": "2026-12-24",
           "close": 2940.5
+        },
+        {
+          "date": "2026-12-25",
+          "close": 2903.5
         }
       ],
       "last_mention_date": "2026-05-20",
       "base_ep_price": 3348.0,
       "base_ep": 662,
-      "current_price": 2940.5,
-      "current_pct": -12.17
+      "current_price": 2903.5,
+      "current_pct": -13.28
     },
     {
       "code": "ROHM",
@@ -29472,13 +29476,17 @@
         {
           "date": "2026-12-24",
           "close": 3215.0
+        },
+        {
+          "date": "2026-12-25",
+          "close": 3169.0
         }
       ],
       "last_mention_date": "2026-05-16",
       "base_ep_price": 4145.0,
       "base_ep": 662,
-      "current_price": 3215.0,
-      "current_pct": -22.44
+      "current_price": 3169.0,
+      "current_pct": -23.55
     },
     {
       "code": "4919",
